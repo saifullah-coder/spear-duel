@@ -1,0 +1,21 @@
+{
+  "name": "spear-duel",
+  "version": "1.0.0",
+  "description": "Spear Duel: a 1v1 castle spear-throwing game with online rooms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js",
+    "test": "node test/test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,21 @@
+# fly launch --copy-config --no-deploy   (then: fly deploy)
+app = "spear-duel"
+primary_region = "fra"
+
+[build]
+
+[env]
+  PORT = "3000"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[http_service.checks]]
+  method = "GET"
+  path = "/healthz"
+  interval = "30s"
+  timeout = "3s"
